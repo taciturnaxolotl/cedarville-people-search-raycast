@@ -66,7 +66,7 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^1.104.11"
+    "@raycast/api": "^2.15.1"
   },
   "devDependencies": {
     "@types/node": "^22.19.15",
